@@ -1,0 +1,4 @@
+npx create-vite@latest journal-trading-ai --template react
+cd journal-trading-ai
+npm install
+npm install recharts
